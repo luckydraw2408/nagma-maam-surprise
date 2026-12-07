@@ -1,0 +1,630 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --pink: #e8a9ba;
+  --rose: #bd718e;
+  --gold: #c9a66b;
+  --cream: #fffaf7;
+  --ink: #493944;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: #fff8f8;
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 15% 20%, #f9dce7 0, transparent 35%),
+    radial-gradient(circle at 85% 75%, #e9e0f7 0, transparent 35%),
+    linear-gradient(135deg, #fffaf6, #fff1f5, #f8f1ff);
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 5;
+}
+
+
+/* GENERAL SCREEN ALIGNMENT */
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  padding: 60px 24px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.screen.active {
+  display: flex;
+  animation: screenReveal 1s ease both;
+}
+
+@keyframes screenReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.eyebrow {
+  color: var(--rose);
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.8;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+
+/* SCREEN 1: BIRTHDAY */
+
+.birthday-content {
+  max-width: 700px;
+  width: 100%;
+  margin: auto;
+  text-align: center;
+}
+
+.cake {
+  font-size: 65px;
+  margin: 5px 0 20px;
+  animation: cakeFloat 3s ease-in-out infinite;
+}
+
+@keyframes cakeFloat {
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+.small-heading {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 8vw, 76px);
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: center;
+}
+
+h1 span {
+  color: var(--rose);
+  font-style: italic;
+}
+
+.gold-line {
+  width: 75px;
+  height: 1px;
+  background: var(--gold);
+  margin: 27px auto;
+}
+
+.birthday-text {
+  font-size: 14px;
+  line-height: 2;
+  color: #806d79;
+  text-align: center;
+}
+
+.floating-hearts {
+  color: var(--rose);
+  font-size: 20px;
+  margin: 24px 0;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.1);
+    opacity: .65;
+  }
+}
+
+
+/* BUTTONS */
+
+.main-button {
+  display: inline-block;
+  border: 1px solid #d8a5b6;
+  color: #87556b;
+  background: rgba(255,255,255,.6);
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  letter-spacing: .3px;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: .3s;
+  margin-top: 28px;
+  max-width: 100%;
+}
+
+.main-button:hover {
+  background: #bd718e;
+  color: white;
+  box-shadow: 0 10px 30px #d8a5b655;
+  transform: translateY(-3px);
+}
+
+.main-button span {
+  margin-left: 9px;
+}
+
+.bottom-caption {
+  font-family: 'Dancing Script', cursive;
+  color: #aa8193;
+  margin-top: 32px;
+  font-size: 18px;
+  text-align: center;
+}
+
+
+/* SCREEN 2: INTRO LETTER */
+
+.letter-card {
+  max-width: 610px;
+  width: 100%;
+  margin: auto;
+  padding: clamp(28px, 6vw, 55px);
+  border: 1px solid #ecd6d8;
+  background: rgba(255,255,255,.72);
+  box-shadow: 0 20px 70px #9b6b7820;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+}
+
+.letter-decoration {
+  font-size: 34px;
+  color: var(--gold);
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.letter-card h2 {
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 6vw, 42px);
+  font-weight: 400;
+  color: #805568;
+  line-height: 1.3;
+}
+
+.letter-body {
+  text-align: left;
+  margin: 30px auto 0;
+  max-width: 490px;
+}
+
+.letter-body p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #776875;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.letter-body .highlight-note {
+  color: #a75f7d;
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.letter-signature {
+  text-align: right;
+  color: var(--rose);
+  font-family: 'Dancing Script', cursive;
+  font-size: 24px;
+  margin-top: 22px;
+}
+
+
+/* SCREEN 3: MUSIC */
+
+.music-content {
+  max-width: 530px;
+  width: 100%;
+  margin: auto;
+  text-align: center;
+}
+
+.music-art {
+  width: 185px;
+  height: 185px;
+  margin: 30px auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d9a0b5, #a48dbd, #f0c9bb);
+  display: grid;
+  place-items: center;
+  position: relative;
+  box-shadow: 0 15px 55px #b78da955;
+}
+
+.music-icon {
+  color: white;
+  font-size: 65px;
+  font-family: serif;
+  z-index: 2;
+}
+
+.music-orbit {
+  position: absolute;
+  inset: -12px;
+  border: 1px solid #c79bb7;
+  border-radius: 50%;
+  animation: orbit 12s linear infinite;
+}
+
+.orbit-two {
+  inset: -23px;
+  border-color: #d6bb92;
+  animation-direction: reverse;
+}
+
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.art-heart {
+  position: absolute;
+  color: white;
+  font-size: 23px;
+}
+
+.heart-one {
+  top: 12px;
+  right: 20px;
+}
+
+.heart-two {
+  bottom: 20px;
+  left: 15px;
+}
+
+.song-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 7vw, 54px);
+  line-height: 1.3;
+  margin: 13px auto;
+  color: #805568;
+  text-align: center;
+}
+
+.song-title i {
+  color: #bd718e;
+  font-weight: 400;
+}
+
+.player {
+  max-width: 380px;
+  width: 100%;
+  margin: 32px auto 0;
+  background: #ffffffa8;
+  padding: 23px;
+  border: 1px solid #ecd7e1;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px #9b6b7815;
+}
+
+.progress-track {
+  height: 4px;
+  background: #eadce3;
+  border-radius: 10px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #bd718e, #c9a66b);
+  border-radius: 10px;
+}
+
+.time-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 9px;
+  color: #a28b99;
+  font-size: 10px;
+}
+
+.player-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  margin: 20px 0 12px;
+}
+
+.play-button {
+  width: 57px;
+  height: 57px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c27c9b, #a68bbd);
+  color: white;
+  font-size: 21px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px #bd718e55;
+  transition: .3s;
+}
+
+.play-button:hover {
+  transform: scale(1.1);
+}
+
+.music-note {
+  color: #c48ca7;
+  font-size: 23px;
+}
+
+.player-caption {
+  color: #967d8b;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.song-instruction {
+  font-family: 'Dancing Script', cursive;
+  font-size: 21px;
+  color: #a47b90;
+  margin-top: 25px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+
+/* FINAL BUTTON ALWAYS VISIBLE */
+
+.final-button {
+  display: inline-block;
+  animation: screenReveal 1s ease;
+}
+
+
+/* SCREEN 4: FINAL LETTER */
+
+.final-content {
+  max-width: 680px;
+  width: 100%;
+  margin: auto;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.final-flower {
+  font-size: 42px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.final-content h2 {
+  text-align: center;
+}
+
+.final-letter {
+  max-width: 590px;
+  width: 100%;
+  margin: 32px auto 0;
+  text-align: left;
+}
+
+.final-letter p {
+  color: #776875;
+  font-size: 14px;
+  line-height: 1.95;
+  margin-bottom: 22px;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.final-letter .final-highlight {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-style: italic;
+  color: #a65e7e;
+  text-align: center;
+  line-height: 1.8;
+  padding: 12px 10px;
+  margin: 25px 0;
+}
+
+.final-letter .last-lines {
+  color: #a65e7e;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  text-align: center;
+  line-height: 1.8;
+  margin-top: 30px;
+}
+
+.love-line {
+  font-family: 'Dancing Script', cursive;
+  font-size: 27px !important;
+  color: #b26483 !important;
+  text-align: center !important;
+  line-height: 1.8 !important;
+  margin-top: 30px;
+}
+
+.final-divider {
+  color: var(--gold);
+  margin: 35px 0 25px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.forever {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 19px;
+  color: #805568;
+  line-height: 1.9;
+  text-align: center;
+  max-width: 570px;
+  margin: auto;
+}
+
+.closing {
+  color: #b26483;
+  font-family: 'Dancing Script', cursive;
+  font-size: 29px;
+  line-height: 1.6;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.signature {
+  color: #a48b98;
+  font-size: 12px;
+  margin-top: 12px;
+  padding-bottom: 35px;
+  text-align: center;
+}
+
+
+/* CONFETTI */
+
+.particle {
+  position: fixed;
+  top: -20px;
+  pointer-events: none;
+  animation: fall linear forwards;
+  z-index: 10;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+
+/* MOBILE ALIGNMENT */
+
+@media (max-width: 600px) {
+
+  .screen {
+    padding: 40px 20px;
+    align-items: center;
+  }
+
+  .birthday-content,
+  .letter-card,
+  .music-content,
+  .final-content {
+    width: 100%;
+  }
+
+  .letter-card {
+    padding: 30px 24px;
+  }
+
+  .letter-body {
+    margin-top: 25px;
+  }
+
+  .letter-body p,
+  .final-letter p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .music-art {
+    width: 150px;
+    height: 150px;
+  }
+
+  .music-icon {
+    font-size: 52px;
+  }
+
+  .song-title {
+    font-size: clamp(32px, 9vw, 42px);
+  }
+
+  .final-letter {
+    margin-top: 25px;
+  }
+
+  .final-letter .final-highlight {
+    font-size: 17px;
+  }
+
+  .love-line {
+    font-size: 24px !important;
+  }
+
+  .closing {
+    font-size: 25px;
+  }
+
+  .main-button {
+    padding: 14px 20px;
+    font-size: 12px;
+  }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+
+}

@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise for Nagma Ma'am ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="ambient"></div>
+  <div id="particles"></div>
+
+  <!-- SCREEN 1: BIRTHDAY -->
+  <section class="screen active" id="screen1">
+
+    <div class="birthday-content">
+
+      <div class="eyebrow">A little celebration of someone special</div>
+
+      <div class="cake">🎂</div>
+
+      <p class="small-heading">Today is all about you</p>
+
+      <h1>Happy Birthday,<br><span>Nagma Maam!</span></h1>
+
+      <div class="gold-line"></div>
+
+      <p class="birthday-text">
+        May life give you all the happiness you deserve.
+      </p>
+
+      <div class="floating-hearts">♡ &nbsp; ✨ &nbsp; ♡</div>
+
+      <button class="main-button" onclick="goToScreen(2)">
+        A little surprise awaits you <span>♡</span>
+      </button>
+
+      <p class="bottom-caption">Made with lots of love,</p>
+
+    </div>
+
+  </section>
+
+
+  <!-- SCREEN 2: INTRODUCTORY NOTE -->
+  <section class="screen" id="screen2">
+
+    <div class="letter-card">
+
+      <div class="letter-decoration">✿</div>
+
+      <p class="eyebrow">A little something from my heart</p>
+
+      <h2>Dear Nagma Maammm,</h2>
+
+      <div class="letter-body">
+
+        <p>
+          Some people deserve more than just a birthday wish.
+          They deserve to know how much they mean to the people
+          whose lives they've touched.
+        </p>
+
+        <p>
+          I wanted to give you something a little different today.
+          Something that carries a little bit of my heart,
+          a thousand unspoken thank you's, and emotions
+          that I could never quite put into words.
+        </p>
+
+        <p class="highlight-note">
+          So, I made something for you. A little surprise,
+          dedicated entirely to you.
+        </p>
+
+        <p>
+          I hope you listen to it with the same warmth
+          with which you've always made me feel.
+        </p>
+
+      </div>
+
+      <div class="letter-signature">Lots of love, always ♡</div>
+
+      <button class="main-button" onclick="goToScreen(3)">
+        There's something I want you to hear <span>♫</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- SCREEN 3: SONG -->
+  <section class="screen" id="screen3">
+
+    <div class="music-content">
+
+      <p class="eyebrow">A song that words alone couldn't express</p>
+
+      <div class="music-art">
+
+        <div class="music-orbit orbit-one"></div>
+        <div class="music-orbit orbit-two"></div>
+
+        <div class="music-icon">♫</div>
+
+        <span class="art-heart heart-one">♡</span>
+        <span class="art-heart heart-two">✧</span>
+
+      </div>
+
+      <h2 class="song-title">
+        More Than A Human<br>
+        <i>Forever In My Heart</i>
+      </h2>
+
+
+      <div class="player">
+
+        <div class="song-progress">
+
+          <div class="progress-track" id="progressTrack">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="time-row">
+            <span id="currentTime">0:00</span>
+            <span id="duration">0:00</span>
+          </div>
+
+        </div>
+
+
+        <div class="player-controls">
+
+          <span class="music-note">♪</span>
+
+          <button class="play-button" id="playButton" onclick="toggleSong()">
+            ▶
+          </button>
+
+          <span class="music-note">♫</span>
+
+        </div>
+
+        <p class="player-caption" id="playerCaption">
+          A little piece of my heart, just for you...
+        </p>
+
+      </div>
+
+
+      <audio id="song" preload="metadata">
+        <source src="Song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+
+
+      <p class="song-instruction" id="songInstruction">
+        Take a moment, sit back and listen. ❤️
+      </p>
+
+
+      <!-- ALWAYS VISIBLE FINAL BUTTON -->
+      <button class="main-button final-button" id="finalButton" onclick="goToScreen(4)">
+        One last little thing... <span>♡</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- SCREEN 4: FINAL LETTER -->
+  <section class="screen" id="screen4">
+
+    <div class="final-content">
+
+      <div class="final-flower">🌷</div>
+
+      <p class="eyebrow">A few words I'll always mean</p>
+
+      <h2>Maamm,</h2>
+
+
+      <div class="final-letter">
+
+        <p>
+          I don't think you will ever truly understand how much
+          of a difference you've made in my life.
+        </p>
+
+        <p>
+          Somewhere between all those little conversations,
+          those random visits, those moments when I came running
+          to you for absolutely no reason, you became someone
+          I cannot imagine my journey without.
+        </p>
+
+        <p>
+          You made me feel heard without having to say much.
+          And without even realising it, you became one of
+          the biggest reasons I grew into the person I am today.
+        </p>
+
+        <p class="final-highlight">
+          If I ever become even half the person you inspired
+          me to be, I'll consider myself incredibly lucky.
+        </p>
+
+        <p>
+          I hope life gives you even a fraction of the happiness
+          you've unknowingly given to so many people.
+        </p>
+
+        <p>
+          And please, for once, take care of yourself as much
+          as you take care of everyone else. Eat properly,
+          stress a little less, and remember that you deserve
+          the same love and care you give so freely.
+        </p>
+
+        <p>
+          No matter where life takes me, a part of everything
+          you've taught me will always stay with me.
+        </p>
+
+        <p class="last-lines">
+          You will always have a very special place in my heart.
+        </p>
+
+        <p class="love-line">
+          I love you nd will forever do it.<br>
+          And I'll forever be grateful that life gave me you. ❤️
+        </p>
+
+      </div>
+
+
+      <div class="final-divider">✧ &nbsp; ♡ &nbsp; ✧</div>
+
+      <p class="forever">
+        You were and will alwys be a part of me and my story.
+      </p>
+
+      <p class="closing">
+        Once Again...Many more happy returns of the day maam!!❤️
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
